@@ -1,0 +1,24 @@
+{
+  "projectName": "qubix3d",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "pnpm",
+  "tailwind": true,
+  "addOnOptions": {},
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "biome",
+    "nitro",
+    "mcp",
+    "shadcn",
+    "paraglide",
+    "t3env",
+    "table",
+    "better-auth",
+    "store",
+    "posthog",
+    "tanstack-query"
+  ]
+}
