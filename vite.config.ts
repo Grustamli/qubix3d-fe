@@ -19,7 +19,8 @@ const config = defineConfig({
     paraglideVitePlugin({
       project: './project.inlang',
       outdir: './src/paraglide',
-      strategy: ['url'],
+      // URL-first locale routing, with SSR-safe fallback when request URL isn't available.
+      strategy: ['url', 'baseLocale'],
     }),
     nitro({ rollupConfig: { external: [/^@sentry\//] } }),
     // this is the plugin that enables path aliases
